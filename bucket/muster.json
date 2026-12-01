@@ -1,12 +1,12 @@
 {
-  "version": "0.9.1",
+  "version": "0.9.2",
   "description": "Run AI agent CLIs in tabs, each a real terminal with its own git state",
   "homepage": "https://github.com/ronny1020/muster",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ronny1020/muster/releases/download/v0.9.1/Muster_0.9.1_x64-setup.exe#/setup.exe",
-      "hash": "5c1fd1045c60d8d0c202701a15947211a62d9dafc9a64fac99e1d0fe44ee57d6"
+      "url": "https://github.com/ronny1020/muster/releases/download/v0.9.2/Muster_0.9.2_x64-setup.exe#/setup.exe",
+      "hash": "9d555a29298098e5987f15491848ebd7953615dddcd64eb22f4d5b6ae7256513"
     }
   },
   "installer": {
